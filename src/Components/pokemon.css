@@ -1,0 +1,259 @@
+@import url('https://fonts.googleapis.com/css2?family=Amarna:ital,wght@0,100..700;1,100..700&family=Exo+2:ital,wght@0,100..900;1,100..900&family=Fira+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Google+Sans+Code:ital,wght@0,300..800;1,300..800&family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Manrope:wght@200..800&family=Markazi+Text:wght@400..700&family=Montserrat:ital,wght@0,100;1,100&family=Oswald:wght@200..700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100;1,100&family=Science+Gothic:wght@100..900&family=Space+Grotesk:wght@300..700&family=Wix+Madefor+Display:wght@400..800&display=swap');
+* {
+	box-sizing: border-box;
+}
+body {
+	margin: 0;
+	padding: 0;
+	font-family: "Wix Madefor Display", sans-serif;
+	font-optical-sizing: auto;
+	font-style: normal;
+	overflow-x: hidden;
+}
+.main_container{
+	width: 100%;
+}
+.loader-wrapper {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	height: 80vh;
+}
+
+.loader-circle {
+	border: 5px solid #f3f3f3;
+	border-top: 5px solid #2672ff;
+	border-radius: 50%;
+	width: 60px;
+	height: 60px;
+	animation: spin 1s linear infinite;
+	margin-bottom: 15px;
+}
+
+.loader-text {
+	font-size: 20px;
+	font-weight: bold;
+}
+
+@keyframes spin {
+	to {
+		transform: rotate(360deg);
+	}
+}
+
+.heading {
+	padding: 10px;
+	font-size: 40px;
+	margin: 5px;
+}
+
+.logo-cnt {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	padding: 0 20px;
+	flex-wrap: wrap;
+	margin: 15px 22px;
+	animation: fadeInUp 0.8s ease forwards;
+
+}
+
+
+
+.search-container {
+	position: sticky;
+	top: 0;
+	left: 0;
+	width: 100%;
+	padding: 13px;
+	z-index: 1000;
+	box-sizing: border-box;
+	transition: all 0.2s ease;
+}
+
+.search-container.active {
+	background-color: rgba(255, 230, 1, 0.962);
+	box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+
+}
+
+
+.search_bar {
+	padding: 19px 20px;
+	width: 100%;
+	max-width: 500px;
+	box-sizing: border-box;
+	border-radius: 20px;
+	margin: 0 auto;
+	display: block;
+	background-color: rgba(38, 114, 255, 0.836);
+	border: none;
+	border-radius: 20px;
+	outline: none;
+	color: rgb(255, 255, 255);
+	font-size: 18px;
+	box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+	transition: all 0.3s ease;
+	
+}
+
+.search_bar:focus {
+	transform: scale(1.03);
+	box-shadow: 0 0 15px rgba(38, 114, 255, 0.6);
+}
+
+.search_bar::placeholder {
+	color: white;
+	font-size: 20px;
+}
+
+.cards {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(250px,250px));
+	justify-content: center;
+	padding: 20px;
+	gap: 60px;
+	transition: 0.3s ease-out;
+}
+
+
+li {
+	list-style: none;
+}
+
+.card-wrapper {
+	animation: fadeInUp 0.5s ease forwards;
+}
+
+.pokemon-card {
+	display: flex;
+	align-items: center;
+	flex-direction: column;
+	width: 100%;
+	max-width: 100%;
+	height: 350px;
+	background-color: white;
+	transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+@keyframes fadeInUp {
+	from {
+		opacity: 0;
+		transform: translateY(20px);
+	}
+	to {
+		opacity: 1;
+		transform: translateY(0);
+	}
+}
+
+.pokemon-card:hover {
+	transform: translateY(-8px) scale(1.03);
+	box-shadow: 0 12px 25px rgba(0, 0, 0, 0.25);
+}
+
+@keyframes fadeInUp {
+	from {
+		opacity: 0;
+		transform: translateY(20px);
+	}
+	to {
+		opacity: 1;
+		transform: translateY(0);
+	}
+}
+
+
+figure {
+	margin: 0;
+}
+
+.pokemon_images {
+	max-width: 100px;
+	padding: 6px;
+	margin: 10px;
+	height: 100px;
+}
+
+.pokemon_name {
+	text-transform: capitalize;
+	margin: 2px;
+	font-size: 20px;
+}
+
+.pokemon_type {
+	background-color: rgba(4, 166, 4, 0.78);
+	padding: 8px;
+	width: 110px;
+	margin: 8px;
+	border-radius: 20px;
+	font-size: 14px;
+	color: white;
+	font-weight: 900;
+
+}
+
+.info-cnt {
+	width: 100%;
+	display: flex;
+	justify-content: center;
+}
+
+.three-col {
+	display: grid;
+	grid-template-columns: 85px 85px 85px;
+	text-align: center;
+
+}
+
+.pokemon_info {
+	font-size: 13px;
+	margin: 2px;
+	padding: 6px
+}
+
+span {
+	font-weight: bold;
+	font-size: 10px;
+}
+
+
+.pokemon_info2 {
+	display: flex;
+	flex-direction: column;
+	margin: 0;
+	font-size: 12px;
+	margin: 4px;
+	padding: 6px;
+	text-align: center;
+}
+
+@media (max-width: 768px) {
+	.cards {
+		gap: 30px;
+	}
+
+	.search_bar {
+		font-size: 14px;
+	}
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+	.logo-cnt {
+		text-align: center;
+		justify-content: center;
+	}
+
+	.search_bar {
+		padding: 15px;
+	}
+
+	.pokemon-card {
+		height: auto;
+		justify-content: center;
+	}
+	.cards {
+		gap: 20px;
+	}
+}
