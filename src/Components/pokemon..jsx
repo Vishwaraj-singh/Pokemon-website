@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from "react"
 import { Pokemoncards } from "./Pokemoncards"
-
+import  pokemoneLogo  from "../image/pokemon.png"
+import  redImg  from "../image/2.svg"
 
 
 export const Pokemon = () => {
@@ -89,10 +90,10 @@ export const Pokemon = () => {
 				<header className="logo-cnt">
 
 					<div className="image">
-						<img src="src/assets/pokemon.png" alt="pokemon" />
+						<img src={pokemoneLogo} alt="pokemon" />
 					</div>
 					<div className="redimg">
-						<img src="src/assets/2.svg" alt="red-img" width="200px" />
+						<img src={redImg} alt="red-img" width="200px" />
 					</div>
 
 
